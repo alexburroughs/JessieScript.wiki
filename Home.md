@@ -17,3 +17,12 @@ print # print the value at the top of the stack
 dup # push a copy of what's at the top of the stack back onto the stack.
 
 Once you've written a program that can take these instructions and execute them, you've essentially created a very simple stack based virtual machine. Since this is a very low level language, you won't need to understand what an AST is, how to parse a grammar into an AST, and translate it to machine code, etc. That's too complicated for a tutorial project. Start with this, and once you've created this little VM, you can start thinking about how you can translate some common constructs into this machine. e.g. you might want to think about how you might translate a C if/else statement or while loop into this language. 
+
+# Comments
+comments are structured as /comment/
+Note: Comments are not counted as lines
+    ex: 1 push 1
+        2 push 2
+        3 /this code pushes/
+        4 add
+        5 jump 3 /this will jump to add/
