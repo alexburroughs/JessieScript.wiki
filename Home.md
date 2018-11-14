@@ -26,3 +26,4 @@ Note: Comments are not counted as lines
         3 /this code pushes/  
         4 add  
         5 jump 3 /this will jump to add/   
+# Addresses jumpa
