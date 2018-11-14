@@ -20,9 +20,9 @@ Once you've written a program that can take these instructions and execute them,
 
 # Comments
 comments are structured as /comment/
-Note: Comments are not counted as lines
-    ex: 1 push 1
-        2 push 2
-        3 /this code pushes/
-        4 add
-        5 jump 3 /this will jump to add/
+Note: Comments are not counted as lines\n
+    ex: 1 push 1 \n
+        2 push 2 \n
+        3 /this code pushes/ \n
+        4 add \n
+        5 jump 3 /this will jump to add/ \n
