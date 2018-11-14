@@ -24,5 +24,5 @@ Note: Comments are not counted as lines
     ex: 1 push 1  
         2 push 2   
         3 /this code pushes/  
-        4 add \n  
+        4 add  
         5 jump 3 /this will jump to add/   
